@@ -1,0 +1,73 @@
+/* Bryce.40 Global Styles */
+/* Retro-Futurist / Skeuomorphic UI Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono:wght@400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Bryce 4.0 Color Palette */
+  --bryce-dark-grey: #2b2b2b;
+  --bryce-darker-grey: #1e1e1e;
+  --bryce-light-grey: #3a3a3a;
+  --bryce-teal: #00c8c8;
+  --bryce-teal-dark: #009999;
+  --bryce-teal-light: #33d4d4;
+  --bryce-text: #cccccc;
+  --bryce-text-dim: #888888;
+  
+  font-family: 'Share Tech Mono', 'Courier New', monospace;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bryce-dark-grey);
+  color: var(--bryce-text);
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Remove default button styles for custom Bryce buttons */
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+}
+
+/* Custom scrollbar styling (Bryce-style) */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bryce-darker-grey);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bryce-light-grey);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bryce-teal-dark);
+}

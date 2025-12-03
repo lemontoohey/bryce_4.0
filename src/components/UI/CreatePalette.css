@@ -1,0 +1,55 @@
+/* Create Palette Styles */
+
+.create-palette {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bryce-dark-grey);
+  overflow-y: auto;
+}
+
+.palette-header {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--bryce-darker-grey);
+  background: linear-gradient(to bottom, var(--bryce-light-grey), var(--bryce-dark-grey));
+}
+
+.palette-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--bryce-teal);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.palette-content {
+  flex: 1;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.palette-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.palette-section-title {
+  font-size: 10px;
+  color: var(--bryce-text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--bryce-darker-grey);
+}
+
+.palette-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
